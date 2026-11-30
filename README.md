@@ -22,4 +22,4 @@ Toute la démarche de configuration et de déploiement (sur VM Devian) est dispo
 
 ## Crédit
 
-[https://github.com/habibahdev][Umm-Habibah] et Joshua Bitho.
+[https://github.com/habibahdev](Umm-Habibah) et Joshua Bitho.
