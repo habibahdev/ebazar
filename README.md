@@ -19,9 +19,6 @@ Elle distingue deux types de particuliers :
 ## Configuration
 Toute la démarche de configuration et de déploiement (sur VM Devian) est disponible [ici](docs/manuel_deploiement.pdf).
 
-## Licence
-[MIT](#).
-
 ## Crédit
 
 [https://github.com/habibahdev](Umm-Habibah) et Joshua Bitho.
