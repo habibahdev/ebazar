@@ -1,4 +1,4 @@
-# E-bazar - Plateform de petites annonces
+# E-bazar - Plateforme de petites annonces
 
 ### Mini projet informatique master 1
 
