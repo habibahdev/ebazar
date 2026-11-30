@@ -2,6 +2,8 @@
 
 ### Mini projet informatique master 1
 
+Une documentation détaillée du projet est disponible [ici](docs/compte_rendu_langage_web.pdf).
+
 ## Description
 
 E-bazar est une plateforme de vente par petites annonces, qui mets en relation des particuliers pour la vente de bien d'occasion.
@@ -15,7 +17,7 @@ Elle distingue deux types de particuliers :
 - Serveur Apache
 
 ## Configuration
-Toute la démarche de configuration et de déploiement (sur VM Devian) est disponible [ici](#)
+Toute la démarche de configuration et de déploiement (sur VM Devian) est disponible [ici](docs/manuel_deploiement.pdf).
 
 ## Licence
 [MIT](#).
